@@ -16,6 +16,7 @@ pub enum Capability {
     Log,
     Notify,
     Emit,
+    WindowServer,
     FsWatch,
     FsDiscover,
     FsCopy,
